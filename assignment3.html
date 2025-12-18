@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Multiplication Table Generator</title>
+   <link rel="stylesheet" href="normalize.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="page-header">
+    <h1>Javascript multiplication table</h1>
+  </header>
+
+  <main class="container">
+    <section class="controls">
+      <p><b>Draw a multiplication table from the inputs below.</b></p>
+      <h2>Table Settings</h2>
+
+      <form id="tableForm" onsubmit="return false;">
+        <label for="rows">Rows:</label>
+        <input type="number" id="rows" name="rows" min="1" max="15" value="15">
+
+        <label for="cols">Columns:</label>
+        <input type="number" id="cols" name="cols" min="1" max="15" value="15">
+
+        <button id="drawBtn" type="button">Click here to draw the table</button>
+      </form>
+    </section>
+
+    <section class="result">
+      <h2>Table Result</h2>
+      <div class="table-wrapper">
+        <table id="resultTable"></table>
+      </div>
+    </section>
+  </main>
+
+  <script src="assignemnt3.js"></script>
+</body>
+</html>
